@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Allan F. Boenig — Resume</title>
+  <meta name="description" content="Resume of Allan F. Boenig — Telecommunications & Broadband Professional">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1a1a1a;
+      --ink-soft: #4a4a4a;
+      --ink-muted: #6e6e6e;
+      --accent: #2c5a7c;
+      --accent-light: #e8f0f6;
+      --rule: #c8c8c8;
+      --bg: #ffffff;
+      --paper: #fafafa;
+      --serif: 'Source Serif 4', 'Georgia', serif;
+      --sans: 'DM Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: var(--sans);
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.6;
+    }
+
+    /* === SCREEN LAYOUT === */
+    .page-wrapper {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+    }
+
+    /* === HEADER === */
+    .header {
+      text-align: center;
+      padding-bottom: 1.5rem;
+      border-bottom: 2px solid var(--accent);
+      margin-bottom: 1.75rem;
+    }
+
+    .header h1 {
+      font-family: var(--serif);
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+      margin-bottom: 0.4rem;
+    }
+
+    .header .contact {
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      line-height: 1.8;
+    }
+
+    .header .contact .sep {
+      display: inline-block;
+      margin: 0 0.4em;
+      color: var(--rule);
+    }
+
+    .header .contact a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .header .contact a:hover {
+      text-decoration: underline;
+    }
+
+    /* === DOWNLOAD BAR (screen only) === */
+    .download-bar {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .download-bar a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4em;
+      font-family: var(--sans);
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--accent);
+      background: var(--accent-light);
+      padding: 0.45em 1.1em;
+      border-radius: 4px;
+      text-decoration: none;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .download-bar a:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .download-bar a svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+
+    /* === SECTIONS === */
+    .section { margin-bottom: 1.5rem; }
+
+    .section-title {
+      font-family: var(--serif);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding-bottom: 0.3rem;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 0.9rem;
+    }
+
+    .summary {
+      font-size: 0.92rem;
+      color: var(--ink-soft);
+      line-height: 1.7;
+    }
+
+    /* === JOB ENTRIES === */
+    .job { margin-bottom: 1.25rem; }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.25rem 1rem;
+      margin-bottom: 0.1rem;
+    }
+
+    .job-company {
+      font-family: var(--sans);
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .job-company .loc {
+      font-weight: 400;
+      color: var(--ink-soft);
+    }
+
+    .job-dates {
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    .job-title {
+      font-family: var(--serif);
+      font-size: 0.9rem;
+      font-style: italic;
+      color: var(--ink-soft);
+      margin-bottom: 0.4rem;
+    }
+
+    .job ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .job ul li {
+      font-size: 0.88rem;
+      color: var(--ink-soft);
+      line-height: 1.65;
+      padding-left: 1.1em;
+      position: relative;
+      margin-bottom: 0.25rem;
+    }
+
+    .job ul li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0.6em;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    /* === SKILLS LINE === */
+    .skills-line {
+      font-size: 0.88rem;
+      color: var(--ink-soft);
+      line-height: 1.7;
+      margin-top: 0.35rem;
+    }
+
+    .skills-line strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* === EDUCATION === */
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.25rem 1rem;
+    }
+
+    .edu-row .school {
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .edu-row .school .loc {
+      font-weight: 400;
+      color: var(--ink-soft);
+    }
+
+    .edu-row .year {
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+    }
+
+    .references {
+      text-align: center;
+      font-size: 0.82rem;
+      font-style: italic;
+      color: var(--ink-muted);
+      margin-top: 2rem;
+    }
+
+    /* === PRINT STYLES === */
+    @media print {
+      html { font-size: 11.5pt; }
+      body { background: #fff; }
+      .page-wrapper {
+        max-width: none;
+        padding: 0;
+        margin: 0;
+      }
+      .download-bar { display: none; }
+      .header { padding-bottom: 0.8rem; margin-bottom: 1rem; }
+      .header h1 { font-size: 1.8rem; }
+      .section { margin-bottom: 0.9rem; }
+      .section-title { margin-bottom: 0.5rem; }
+      .job { margin-bottom: 0.75rem; }
+      .job ul li { margin-bottom: 0.1rem; }
+      a { color: var(--ink) !important; text-decoration: none !important; }
+
+      @page {
+        size: letter;
+        margin: 0.65in 0.75in;
+      }
+    }
+
+    /* === RESPONSIVE === */
+    @media (max-width: 600px) {
+      .header h1 { font-size: 1.7rem; }
+      .job-header { flex-direction: column; gap: 0; }
+      .job-dates { font-size: 0.82rem; }
+      .edu-row { flex-direction: column; gap: 0; }
+    }
+
+    /* subtle entrance */
+    @media (prefers-reduced-motion: no-preference) {
+      .section {
+        opacity: 0;
+        transform: translateY(10px);
+        animation: fadeUp 0.5s ease forwards;
+      }
+      .section:nth-child(1) { animation-delay: 0.05s; }
+      .section:nth-child(2) { animation-delay: 0.1s; }
+      .section:nth-child(3) { animation-delay: 0.15s; }
+      .section:nth-child(4) { animation-delay: 0.2s; }
+      .section:nth-child(5) { animation-delay: 0.25s; }
+
+      @keyframes fadeUp {
+        to { opacity: 1; transform: translateY(0); }
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <!-- HEADER -->
+    <header class="header">
+      <h1>Allan F. Boenig</h1>
+      <div class="contact">
+        10292 St Hwy 46<span class="sep">·</span>Pipe Creek, TX 78063<br>
+        <a href="tel:+12108346135">210-834-6135</a>
+        <span class="sep">·</span>
+        <a href="mailto:allan_boenig@yahoo.com">allan_boenig@yahoo.com</a>
+      </div>
+    </header>
+
+    <!-- DOWNLOAD -->
+    <div class="download-bar">
+      <a href="javascript:window.print()">
+        <svg viewBox="0 0 24 24"><path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3zm-3 11H8v-5h8v5zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-1-9H6v4h12V3z"/></svg>
+        Print / Save PDF
+      </a>
+    </div>
+
+    <!-- SUMMARY -->
+    <div class="section">
+      <h2 class="section-title">Professional Summary</h2>
+      <p class="summary">
+        Telecommunications and broadband professional with over 12 years of combined experience in fiber-optic installation, network troubleshooting, and customer premise equipment service across AT&T and Spectrum. Proven ability to install, maintain, and repair video, internet, and voice services in both residential and commercial settings. Experienced in fiber-optic and microwave communications equipment, remote troubleshooting tools, and field service operations. Strong customer service skills with a track record of training new technicians and developing supplemental training programs. Safety-focused team player comfortable working independently, at heights, and in fast-paced environments.
+      </p>
+    </div>
+
+    <!-- RELEVANT EXPERIENCE -->
+    <div class="section">
+      <h2 class="section-title">Relevant Telecommunications Experience</h2>
+
+      <!-- AT&T -->
+      <div class="job">
+        <div class="job-header">
+          <span class="job-company">AT&T <span class="loc">| San Antonio, Texas</span></span>
+          <span class="job-dates">November 1999 – September 2009</span>
+        </div>
+        <div class="job-title">System Technician</div>
+        <ul>
+          <li>Installed and maintained telecommunications equipment in Central Office, Remote Terminal, and Customer Premise locations across residential and commercial accounts.</li>
+          <li>Worked with digital and analog communications equipment including fiber-optic and microwave systems, gaining hands-on experience with fiber plant infrastructure.</li>
+          <li>Maintained static and portable backup and emergency power equipment to ensure uninterrupted service delivery.</li>
+          <li>Troubleshot installed services to identify and repair service-affecting issues, restoring connectivity in a timely manner.</li>
+          <li>Installed and maintained satellite television services in single-family (SFU) and multi-dwelling unit (MDU) environments.</li>
+          <li>Collaborated with customers to assess service needs and ensure solutions met their requirements.</li>
+          <li>Worked independently and as part of a team with minimal supervision in both indoor and outdoor field conditions.</li>
+        </ul>
+      </div>
+
+      <!-- Spectrum -->
+      <div class="job">
+        <div class="job-header">
+          <span class="job-company">Spectrum (Charter Communications) <span class="loc">| San Antonio, Texas</span></span>
+          <span class="job-dates">August 2017 – October 2022</span>
+        </div>
+        <div class="job-title">Field Technician (August 2017 – January 2020)</div>
+        <ul>
+          <li>Installed and repaired video, internet, and voice (VoIP) equipment at customer premises for residential and commercial subscribers.</li>
+          <li>Ensured premise and network equipment operated within specifications to provide uninterrupted customer service.</li>
+          <li>Provided customer education on services ordered and optional services to enhance the customer experience.</li>
+          <li>Interfaced with various departments to address issues outside of immediate job scope and ensure first-call resolution.</li>
+          <li>Applied knowledge of TCP/IP, routing, DNS, and DHCP to diagnose and resolve network connectivity issues.</li>
+        </ul>
+
+        <div class="job-title" style="margin-top: 0.6rem;">Customer Service Representative (January 2020 – October 2022)</div>
+        <ul>
+          <li>Provided technical and billing support to new and existing video, internet, and telephone customers.</li>
+          <li>Used remote troubleshooting tools to diagnose and resolve customer premise equipment issues, ensuring devices operated within specifications.</li>
+          <li>Educated customers on services, equipment operation, and basic troubleshooting steps to improve self-service capability.</li>
+          <li>Trained new hires on technical and soft skills, developing supplemental training materials to address knowledge gaps in formal programs.</li>
+          <li>Provided feedback and assistance to identify knowledge gaps and improve Tier One troubleshooting methodology across the team.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ADDITIONAL EXPERIENCE -->
+    <div class="section">
+      <h2 class="section-title">Additional Experience</h2>
+
+      <div class="job">
+        <div class="job-header">
+          <span class="job-company">The Home Depot <span class="loc">| Boerne, Texas</span></span>
+          <span class="job-dates">January 2023 – Present</span>
+        </div>
+        <div class="job-title">Department Supervisor</div>
+        <ul>
+          <li>Supervise department operations, multitasking across several projects while providing solutions to internal and external customers.</li>
+          <li>Certified Lift Equipment operator and trainer; Co-Captain of Store safety and security compliance team.</li>
+          <li>Train new associates and provide cross-departmental support including freight operations and order fulfillment.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <span class="job-company">The Home Depot <span class="loc">| Boerne, Texas</span></span>
+          <span class="job-dates">March 2013 – November 2016</span>
+        </div>
+        <div class="job-title">Department Supervisor – Lumber/Building Materials</div>
+        <ul>
+          <li>Led department operations and served as new associate coach and trainer for all departments.</li>
+          <li>Certified Lift Truck/Forklift operator and trainer; Captain of Store safety and security compliance team.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <span class="job-company">Mission Pharmacal <span class="loc">| Boerne, Texas</span></span>
+          <span class="job-dates">November 2016 – August 2017</span>
+        </div>
+        <div class="job-title">Distribution Technician</div>
+        <ul>
+          <li>Operated forklift, reach truck, turret lift, and other heavy equipment in a fast-paced distribution environment.</li>
+          <li>Managed international shipping logistics and ensured compliance with U.S. and foreign customs regulations.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <span class="job-company">Bandera Gun Club <span class="loc">| Bandera, Texas</span></span>
+          <span class="job-dates">March 2010 – March 2013</span>
+        </div>
+        <div class="job-title">Facilities Manager</div>
+        <ul>
+          <li>Oversaw club personnel, maintained facilities and equipment, and ensured compliance with local, state, and federal regulations.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- EDUCATION & SKILLS -->
+    <div class="section">
+      <h2 class="section-title">Education &amp; Skills</h2>
+      <div class="edu-row">
+        <span class="school">John Marshall High School <span class="loc">| San Antonio, Texas</span></span>
+        <span class="year">May 1991</span>
+      </div>
+      <p class="skills-line">
+        <strong>Key Skills:</strong> Fiber-optic &amp; telecom installation and repair · VoIP/voice services · Network troubleshooting (TCP/IP, DNS, DHCP, routing) · Customer premise equipment · Remote troubleshooting tools · Bucket truck &amp; lift equipment operation and training · Safety compliance · Team training &amp; development
+      </p>
+    </div>
+
+    <p class="references">References available upon request.</p>
+
+  </div>
+</body>
+</html>
